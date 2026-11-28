@@ -548,7 +548,7 @@
   "era": "클래식",
   "included": true,
   "reason": "",
-  "coverage": 1.0,
+  "coverage": 0.9623,
   "card_count": 106
  },
  "pl1": {
@@ -1107,7 +1107,7 @@
   "era": "모던",
   "included": true,
   "reason": "",
-  "coverage": 1.0,
+  "coverage": 0.9763,
   "card_count": 169
  },
  "2017sm": {
@@ -1866,7 +1866,7 @@
   "era": "최신",
   "included": true,
   "reason": "",
-  "coverage": 0.9864,
+  "coverage": 1.0,
   "card_count": 295
  },
  "B2a": {
