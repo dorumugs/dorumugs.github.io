@@ -85,6 +85,11 @@
    "fetched": "2026-08-10",
    "stage": "추진위구성"
   },
+  "DaejodongA2": {
+   "events": 8,
+   "fetched": "2026-11-30",
+   "stage": "조합설립인가"
+  },
   "Daeseon": {
    "events": 13,
    "fetched": "2026-08-10",
@@ -831,8 +836,13 @@
    "stage": "조합설립인가"
   },
   "banpomido2": {
+   "events": 2,
+   "fetched": "2026-11-30",
+   "stage": "추진위원회승인"
+  },
+  "banpomido222": {
    "events": 0,
-   "fetched": "2026-09-07",
+   "fetched": "2026-11-30",
    "stage": "조합설립인가"
   },
   "banpomv": {
@@ -1590,6 +1600,11 @@
    "fetched": "2026-10-05",
    "stage": "조합청산"
   },
+  "eungam675": {
+   "events": 0,
+   "fetched": "2026-11-30",
+   "stage": "추진위원회승인"
+  },
   "eungam700": {
    "events": 9,
    "fetched": "2026-11-02",
@@ -1992,8 +2007,8 @@
   },
   "gongjak": {
    "events": 13,
-   "fetched": "2026-10-12",
-   "stage": "사업시행자지정"
+   "fetched": "2026-11-30",
+   "stage": "사업시행인가"
   },
   "gongwonhansin": {
    "events": 0,
@@ -2514,6 +2529,11 @@
    "events": 0,
    "fetched": "2026-11-23",
    "stage": "정비계획 수립"
+  },
+  "jang-wi11": {
+   "events": 0,
+   "fetched": "2026-11-30",
+   "stage": "사업시행자지정"
   },
   "jang111": {
    "events": 21,
@@ -3101,9 +3121,9 @@
    "stage": "조합설립인가"
   },
   "mia258": {
-   "events": 7,
-   "fetched": "2026-11-16",
-   "stage": "추진위원회승인"
+   "events": 9,
+   "fetched": "2026-11-30",
+   "stage": "조합설립인가"
   },
   "mia2johap": {
    "events": 39,
@@ -3446,83 +3466,88 @@
    "stage": "정비계획 수립"
   },
   "myeonmok6moa": {
-   "events": 0,
-   "fetched": "2026-07-31",
+   "events": 2,
+   "fetched": "2026-11-30",
    "stage": "조합설립인가"
   },
   "myeonmok7": {
    "events": 12,
-   "fetched": "2026-07-31",
+   "fetched": "2026-11-30",
    "stage": "조합설립인가"
   },
   "myeonmokbon2": {
-   "events": 8,
-   "fetched": "2026-07-31",
+   "events": 12,
+   "fetched": "2026-11-30",
    "stage": "조합설립인가"
   },
   "myeonmokbon3": {
-   "events": 4,
-   "fetched": "2026-07-31",
+   "events": 6,
+   "fetched": "2026-11-30",
    "stage": "조합설립인가"
   },
   "myeonmokbon5": {
-   "events": 2,
-   "fetched": "2026-07-31",
+   "events": 6,
+   "fetched": "2026-11-30",
    "stage": "조합설립인가"
   },
   "myeonmokdong": {
    "events": 0,
-   "fetched": "2026-07-31",
+   "fetched": "2026-11-30",
    "stage": "정비계획 수립"
   },
   "myunkmok3-1": {
    "events": 6,
-   "fetched": "2026-07-31",
+   "fetched": "2026-11-30",
    "stage": "조합설립인가"
   },
   "myunmok2-5": {
-   "events": 0,
-   "fetched": "2026-07-31",
+   "events": 6,
+   "fetched": "2026-11-30",
    "stage": "조합설립인가"
   },
   "myunmok3-2": {
    "events": 6,
-   "fetched": "2026-07-31",
+   "fetched": "2026-11-30",
    "stage": "조합설립인가"
   },
   "myunmok3-3": {
    "events": 8,
-   "fetched": "2026-07-31",
+   "fetched": "2026-11-30",
    "stage": "조합설립인가"
   },
   "myunmok3-7": {
    "events": 6,
-   "fetched": "2026-07-31",
+   "fetched": "2026-11-30",
    "stage": "조합설립인가"
   },
   "myunmok3-8": {
    "events": 8,
-   "fetched": "2026-07-31",
+   "fetched": "2026-11-30",
    "stage": "조합설립인가"
   },
   "n7h867XW": {
    "events": 89,
-   "fetched": "2026-07-31",
+   "fetched": "2026-11-30",
    "stage": "조합청산"
   },
   "naebang": {
    "events": 0,
-   "fetched": "2026-07-31",
+   "fetched": "2026-11-30",
    "stage": "추진위원회승인"
   },
   "namguro1234": {
    "events": 3,
-   "fetched": "2026-07-31",
+   "fetched": "2026-11-30",
    "stage": "사업시행인가"
   },
+  "namguro1st": {
+   "events": 2,
+   "fetched": "2026-11-30",
+   "stage": "추진위원회승인"
+  },
   "namsung": {
-   "events": 38,
-   "fetched": "2026-07-31",
+   "events": 40,
+   "fetched": "2026-11-30",
    "stage": "사업시행인가"
   },
   "namsung0405": {
@@ -3537,32 +3562,32 @@
   },
   "namtaremodel": {
    "events": 0,
-   "fetched": "2026-07-31",
+   "fetched": "2026-11-30",
    "stage": ""
   },
   "namyang": {
    "events": 0,
-   "fetched": "2026-07-31",
+   "fetched": "2026-11-30",
    "stage": "이전고시"
   },
   "namyeong2": {
-   "events": 24,
-   "fetched": "2026-07-31",
+   "events": 25,
+   "fetched": "2026-11-30",
    "stage": "조합설립인가"
   },
   "newanam": {
    "events": 0,
-   "fetched": "2026-07-31",
+   "fetched": "2026-11-30",
    "stage": ""
   },
   "newdbu2": {
    "events": 0,
-   "fetched": "2026-07-31",
+   "fetched": "2026-11-30",
    "stage": "조합원 모집신고"
   },
   "newgaeyuldong": {
    "events": 12,
-   "fetched": "2026-07-31",
+   "fetched": "2026-11-30",
    "stage": "사업시행인가"
   },
   "nokbeon73": {
@@ -3572,52 +3597,52 @@
   },
   "nokbun1": {
    "events": 120,
-   "fetched": "2026-07-31",
+   "fetched": "2026-11-30",
    "stage": "조합청산"
   },
   "nokbun2": {
    "events": 90,
-   "fetched": "2026-07-31",
+   "fetched": "2026-11-30",
    "stage": "조합해산"
   },
   "northah2": {
-   "events": 74,
-   "fetched": "2026-07-31",
+   "events": 82,
+   "fetched": "2026-11-30",
    "stage": "관리처분인가"
   },
   "noryang2": {
    "events": 52,
-   "fetched": "2026-07-31",
+   "fetched": "2026-11-30",
    "stage": "착공"
   },
   "noryangin1": {
-   "events": 43,
-   "fetched": "2026-07-31",
+   "events": 45,
+   "fetched": "2026-11-30",
    "stage": "관리처분인가"
   },
   "noryangjin4": {
-   "events": 42,
-   "fetched": "2026-07-31",
+   "events": 44,
+   "fetched": "2026-11-30",
    "stage": "관리처분인가"
   },
   "noryangjin5": {
-   "events": 37,
-   "fetched": "2026-07-31",
+   "events": 39,
+   "fetched": "2026-11-30",
    "stage": "관리처분인가"
   },
   "noryangjin6": {
    "events": 63,
-   "fetched": "2026-07-31",
+   "fetched": "2026-11-30",
    "stage": "착공"
   },
   "noryangjin7": {
-   "events": 55,
-   "fetched": "2026-07-31",
+   "events": 62,
+   "fetched": "2026-11-30",
    "stage": "관리처분인가"
   },
   "noryangjin8": {
-   "events": 83,
-   "fetched": "2026-07-31",
+   "events": 84,
+   "fetched": "2026-11-30",
    "stage": "분양"
   },
   "nubulddy": {
@@ -3627,12 +3652,12 @@
   },
   "o7m6hv1r": {
    "events": 40,
-   "fetched": "2026-07-31",
+   "fetched": "2026-11-30",
    "stage": "분양"
   },
   "oOJD6Ubw": {
    "events": 46,
-   "fetched": "2026-07-31",
+   "fetched": "2026-11-30",
    "stage": "조합해산"
   },
   "ob2n757B": {
@@ -3642,22 +3667,22 @@
   },
   "ogd143": {
    "events": 17,
-   "fetched": "2026-07-31",
+   "fetched": "2026-11-30",
    "stage": "관리처분인가"
   },
   "ogeum35-1": {
    "events": 16,
-   "fetched": "2026-07-31",
+   "fetched": "2026-11-30",
    "stage": "조합설립인가"
   },
   "ogeumhyundai": {
-   "events": 20,
-   "fetched": "2026-07-31",
+   "events": 22,
+   "fetched": "2026-11-30",
    "stage": "조합설립인가"
   },
   "ogum147": {
    "events": 11,
-   "fetched": "2026-07-31",
+   "fetched": "2026-11-30",
    "stage": "관리처분인가"
   },
   "okcheon": {
@@ -3671,8 +3696,8 @@
    "stage": "추진위원회승인"
   },
   "olympicapt": {
-   "events": 2,
-   "fetched": "2026-07-31",
+   "events": 4,
+   "fetched": "2026-11-30",
    "stage": "추진위원회승인"
   },
   "onsudong": {
@@ -3682,7 +3707,7 @@
   },
   "oryudong4": {
    "events": 0,
-   "fetched": "2026-07-31",
+   "fetched": "2026-11-30",
    "stage": "정비계획 수립"
   },
   "osunggaro": {
@@ -4340,6 +4365,11 @@
    "fetched": "2026-07-31",
    "stage": "조합설립인가"
   },
+  "shin4remo": {
+   "events": 0,
+   "fetched": "2026-11-30",
+   "stage": ""
+  },
   "shinan": {
    "events": 62,
    "fetched": "2026-07-31",
@@ -4801,9 +4831,9 @@
    "stage": "조합설립인가"
   },
   "sungindong725": {
-   "events": 0,
-   "fetched": "2026-07-31",
-   "stage": "정비계획 수립"
+   "events": 1,
+   "fetched": "2026-11-30",
+   "stage": "추진위원회승인"
   },
   "sungrak2203": {
    "events": 10,
@@ -5276,8 +5306,6 @@
    "stage": "조합해산"
   }
  },
- "failed": {
-  "eungam675": "error: HTTP Error 404: Not Found"
- },
+ "failed": {},
  "version": 1
 }
