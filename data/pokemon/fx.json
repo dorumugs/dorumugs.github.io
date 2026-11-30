@@ -2,10 +2,10 @@
  "base": "USD",
  "rates": {
   "USD": 1.0,
-  "KRW": 1335.5234,
-  "EUR": 0.913638,
-  "JPY": 159.5176
+  "KRW": 1334.2815,
+  "EUR": 0.914315,
+  "JPY": 159.5414
  },
- "date": "29 Nov 2026",
+ "date": "30 Nov 2026",
  "source": "open.er-api.com"
 }

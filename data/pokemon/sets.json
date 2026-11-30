@@ -13,7 +13,7 @@
   "era": "빈티지",
   "included": true,
   "reason": "",
-  "coverage": 1.0,
+  "coverage": 0.9608,
   "card_count": 102
  },
  "base2": {
@@ -22,7 +22,7 @@
   "era": "빈티지",
   "included": true,
   "reason": "",
-  "coverage": 1.0,
+  "coverage": 0.9375,
   "card_count": 64
  },
  "basep": {
@@ -188,7 +188,7 @@
   "era": "빈티지",
   "included": true,
   "reason": "",
-  "coverage": 1.0,
+  "coverage": 0.9945,
   "card_count": 182
  },
  "ex1": {
@@ -197,7 +197,7 @@
   "era": "빈티지",
   "included": true,
   "reason": "",
-  "coverage": 0.9633,
+  "coverage": 1.0,
   "card_count": 109
  },
  "ex2": {
@@ -329,7 +329,7 @@
   "era": "클래식",
   "included": true,
   "reason": "",
-  "coverage": 1.0,
+  "coverage": 0.9915,
   "card_count": 117
  },
  "exu": {
@@ -548,7 +548,7 @@
   "era": "클래식",
   "included": true,
   "reason": "",
-  "coverage": 0.9623,
+  "coverage": 1.0,
   "card_count": 106
  },
  "pl1": {
@@ -1107,7 +1107,7 @@
   "era": "모던",
   "included": true,
   "reason": "",
-  "coverage": 0.9763,
+  "coverage": 1.0,
   "card_count": 169
  },
  "2017sm": {
