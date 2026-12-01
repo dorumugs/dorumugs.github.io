@@ -13,7 +13,7 @@
   "era": "빈티지",
   "included": true,
   "reason": "",
-  "coverage": 0.9608,
+  "coverage": 1.0,
   "card_count": 102
  },
  "base2": {
@@ -22,7 +22,7 @@
   "era": "빈티지",
   "included": true,
   "reason": "",
-  "coverage": 0.9375,
+  "coverage": 1.0,
   "card_count": 64
  },
  "basep": {
@@ -1619,7 +1619,7 @@
   "era": "최신",
   "included": true,
   "reason": "",
-  "coverage": 1.0,
+  "coverage": 0.9823,
   "card_count": 226
  },
  "sv06.5": {
