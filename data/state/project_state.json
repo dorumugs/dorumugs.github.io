@@ -1731,9 +1731,9 @@
    "stage": "관리처분인가"
   },
   "gaepo6_7": {
-   "events": 48,
-   "fetched": "2026-10-05",
-   "stage": "사업시행인가"
+   "events": 51,
+   "fetched": "2026-12-07",
+   "stage": "관리처분인가"
   },
   "gaepoS": {
    "events": 48,
@@ -1916,9 +1916,9 @@
    "stage": "정비계획 수립"
   },
   "gileum5": {
-   "events": 17,
-   "fetched": "2026-10-12",
-   "stage": "조합설립인가"
+   "events": 20,
+   "fetched": "2026-12-07",
+   "stage": "사업시행인가"
   },
   "gileumnt": {
    "events": 91,
@@ -2281,9 +2281,9 @@
    "stage": "조합설립인가"
   },
   "hongje267": {
-   "events": 8,
-   "fetched": "2026-10-26",
-   "stage": "추진위원회승인"
+   "events": 10,
+   "fetched": "2026-12-07",
+   "stage": "조합설립인가"
   },
   "hongjedong238": {
    "events": 10,
@@ -2692,8 +2692,8 @@
   },
   "jeongneungstation": {
    "events": 0,
-   "fetched": "2026-11-02",
-   "stage": "조합원 모집신고"
+   "fetched": "2026-12-07",
+   "stage": "조합규약작성"
   },
   "jeongreung": {
    "events": 22,
@@ -2774,6 +2774,11 @@
    "events": 8,
    "fetched": "2026-11-09",
    "stage": "추진위원회승인"
+  },
+  "jonggeon516": {
+   "events": 0,
+   "fetched": "2026-12-07",
+   "stage": "조합설립인가"
   },
   "joonghwa2-1": {
    "events": 14,
@@ -3134,6 +3139,11 @@
    "events": 0,
    "fetched": "2026-11-02",
    "stage": "정비구역지정"
+  },
+  "mia3451": {
+   "events": 0,
+   "fetched": "2026-12-07",
+   "stage": "추진위원회승인"
   },
   "mia3mia3": {
    "events": 14,
@@ -3712,42 +3722,42 @@
   },
   "osunggaro": {
    "events": 16,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "사업시행인가"
   },
   "pJ01yST9": {
    "events": 49,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "조합청산"
   },
   "paX41R06": {
    "events": 45,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "조합설립인가"
   },
   "pcPSfIGJ": {
    "events": 70,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "조합해산"
   },
   "phgaro": {
    "events": 0,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "조합설립인가"
   },
   "pny3y2Z5": {
    "events": 19,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "사업시행인가"
   },
   "purpler3ama": {
-   "events": 2,
-   "fetched": "2026-07-31",
+   "events": 6,
+   "fetched": "2026-12-07",
    "stage": "조합설립인가"
   },
   "q0l9uko6": {
    "events": 43,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "사업시행인가"
   },
   "qweasd": {
@@ -3757,37 +3767,37 @@
   },
   "rchEsG60": {
    "events": 45,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "관리처분인가"
   },
   "rgw5lT43": {
    "events": 56,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "조합청산"
   },
   "rhdejr18": {
    "events": 2,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "조합설립인가"
   },
   "rhdrhd": {
    "events": 0,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "정비계획 수립"
   },
   "rhkdgmdckd3": {
    "events": 0,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "정비계획 수립"
   },
   "riverhd": {
    "events": 0,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "조합설립인가"
   },
   "riverhyundai": {
    "events": 0,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "조합설립인가"
   },
   "rjdudur1wldur": {
@@ -3797,12 +3807,12 @@
   },
   "rjdudur2wldur": {
    "events": 0,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": ""
   },
   "rjduvkzmcnwlsdnl": {
    "events": 0,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "지구단위계획수립/건축심의/교통심의"
   },
   "rkfkkr1": {
@@ -3816,13 +3826,13 @@
    "stage": ""
   },
   "rmrehd156": {
-   "events": 6,
-   "fetched": "2026-07-31",
+   "events": 14,
+   "fetched": "2026-12-07",
    "stage": "조합설립인가"
   },
   "ruddngus": {
    "events": 2,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "추진위원회승인"
   },
   "s-injeong": {
@@ -3832,7 +3842,7 @@
   },
   "sYHG6x74": {
    "events": 26,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "사업시행인가"
   },
   "sadang05": {
@@ -3841,8 +3851,8 @@
    "stage": "조합원 모집신고"
   },
   "sadang12": {
-   "events": 5,
-   "fetched": "2026-07-31",
+   "events": 9,
+   "fetched": "2026-12-07",
    "stage": "추진위원회승인"
   },
   "sadang17": {
@@ -3852,7 +3862,7 @@
   },
   "sadang2061": {
    "events": 17,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "조합설립인가"
   },
   "sadang252": {
@@ -3862,27 +3872,27 @@
   },
   "sadang2dong": {
    "events": 0,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": ""
   },
   "sadang3": {
    "events": 105,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "조합해산"
   },
   "sadang5": {
-   "events": 40,
-   "fetched": "2026-07-31",
+   "events": 44,
+   "fetched": "2026-12-07",
    "stage": "사업시행인가"
   },
   "sadong4": {
    "events": 8,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "조합설립인가"
   },
   "saejeol1": {
    "events": 0,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "정비계획 수립"
   },
   "sagajeong": {
@@ -3892,7 +3902,7 @@
   },
   "sagajung": {
    "events": 0,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "정비계획 수립"
   },
   "sageun293": {
@@ -3901,63 +3911,63 @@
    "stage": "정비구역지정"
   },
   "samgak-mansion": {
-   "events": 5,
-   "fetched": "2026-07-31",
+   "events": 9,
+   "fetched": "2026-12-07",
    "stage": "추진위원회승인"
   },
   "samho3": {
    "events": 83,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "조합해산"
   },
   "samho4": {
    "events": 51,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "조합해산"
   },
   "samho4apt": {
-   "events": 2,
-   "fetched": "2026-07-31",
+   "events": 4,
+   "fetched": "2026-12-07",
    "stage": "추진위원회승인"
   },
   "samho5": {
-   "events": 45,
-   "fetched": "2026-07-31",
+   "events": 58,
+   "fetched": "2026-12-07",
    "stage": "조합설립인가"
   },
   "samhung": {
    "events": 39,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "사업시행인가"
   },
   "samhwan": {
-   "events": 54,
-   "fetched": "2026-07-31",
+   "events": 60,
+   "fetched": "2026-12-07",
    "stage": "관리처분인가"
   },
   "samhwandobong": {
-   "events": 4,
-   "fetched": "2026-07-31",
+   "events": 6,
+   "fetched": "2026-12-07",
    "stage": "사업시행자지정"
   },
   "samic11a": {
-   "events": 2,
-   "fetched": "2026-07-31",
+   "events": 6,
+   "fetched": "2026-12-07",
    "stage": "조합설립인가"
   },
   "samiik": {
    "events": 5,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "사업시행자지정"
   },
   "samik82": {
    "events": 83,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "조합청산"
   },
   "samik869": {
    "events": 35,
-   "fetched": "2026-07-31",
+   "fetched": "2026-12-07",
    "stage": "추진위원회승인"
   },
   "samikgreen2": {
@@ -4367,8 +4377,8 @@
   },
   "shin4remo": {
    "events": 0,
-   "fetched": "2026-11-30",
-   "stage": ""
+   "fetched": "2026-12-07",
+   "stage": "시공사 선정"
   },
   "shinan": {
    "events": 62,
@@ -5080,6 +5090,11 @@
    "fetched": "2026-07-31",
    "stage": "사업시행인가"
   },
+  "ws2336": {
+   "events": 0,
+   "fetched": "2026-12-07",
+   "stage": "조합설립인가"
+  },
   "ws260303": {
    "events": 4,
    "fetched": "2026-07-31",
@@ -5189,6 +5204,11 @@
    "events": 57,
    "fetched": "2026-07-31",
    "stage": "조합설립인가"
+  },
+  "yjyyjy2026": {
+   "events": 0,
+   "fetched": "2026-12-07",
+   "stage": "정비계획 수립"
   },
   "yongdap": {
    "events": 136,
