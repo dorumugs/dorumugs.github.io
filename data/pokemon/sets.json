@@ -64,7 +64,7 @@
   "era": "빈티지",
   "included": true,
   "reason": "",
-  "coverage": 0.9692,
+  "coverage": 1.0,
   "card_count": 130
  },
  "base5": {
@@ -389,7 +389,7 @@
   "era": "클래식",
   "included": true,
   "reason": "",
-  "coverage": 0.973,
+  "coverage": 0.982,
   "card_count": 111
  },
  "pop4": {
@@ -530,7 +530,7 @@
   "era": "클래식",
   "included": true,
   "reason": "",
-  "coverage": 0.911,
+  "coverage": 0.9384,
   "card_count": 146
  },
  "pop8": {
