@@ -1065,7 +1065,7 @@
   "era": "모던",
   "included": true,
   "reason": "",
-  "coverage": 0.9823,
+  "coverage": 0.9912,
   "card_count": 113
  },
  "smp": {
@@ -1866,7 +1866,7 @@
   "era": "최신",
   "included": true,
   "reason": "",
-  "coverage": 0.9729,
+  "coverage": 1.0,
   "card_count": 295
  },
  "B2a": {
